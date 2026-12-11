@@ -1,0 +1,29 @@
+# Cheng-Yeh Chen
+
+> Fourth-year Ph.D. student in Electrical and Computer Engineering at Georgia Tech (GNAN Lab, advisor Prof. Raghupathy Sivakumar). Works on brain-computer interfaces and NeuroAI: measuring where brains and transformer models align, predicting brain activity from models, and decoding images and text from EEG, MEG and fMRI. Open to research internships in 2027.
+
+## Key results
+
+- ICLR 2026 paper, first author: "The Mind's Transformer: Computational Neuroanatomy of LLM-Brain Alignment" (Cheng-Yeh Chen, Raghupathy Sivakumar). Review scores in the top 7%. Tests 13 states inside each transformer block, in 21 LLMs, against fMRI from 49 listeners. Choosing the right states improves the fit in primary auditory cortex by 31%.
+- 3rd place of 169, Track 1 (EEG-to-image), EEG/EMG Foundation Challenge, Brain and Body Workshop at NeurIPS 2026. Method: a gallery loss that uses every training image as a wrong answer.
+- 2nd place and Best Challenge Paper, LoViF 2026 Challenge on Ultra-Low Bitrate Image Compression, LoViF Workshop at ECCV 2026. Paper: "Frozen Decoder, Better Bits: Per-Image Latent Rate-Distortion Optimization for Ultra-Low Bitrate Compression" (Cheng-Yeh Chen, Raghupathy Sivakumar).
+- Manuscript under review: "EEG Does Not Spell What You Read: Semantic Neighbourhood Synthesis for Open-Vocabulary EEG-to-Text".
+- 5th of 53, MEG speech detection, 2025 PNPL (LibriBrain) Competition, NeurIPS 2025 Competition Track (team lead).
+
+## Background
+
+- Ph.D. student, Electrical and Computer Engineering, Georgia Institute of Technology, 2023 to present.
+- M.S., Communication Engineering, National Taiwan University, 2019 to 2021.
+- B.S., Electrical Engineering, National Taiwan University, 2015 to 2019.
+- Skills: transformer probing, brain encoding and decoding with fMRI, EEG, MEG and iEEG; PyTorch, Hugging Face, nilearn; Python, C/C++, MATLAB, Bash.
+
+## Links
+
+- [Homepage](https://cheng-yeh.github.io/): selected work, publications and background
+- [CV](https://cheng-yeh.github.io/assets/Cheng-Yeh-Chen-CV.pdf)
+- [Google Scholar](https://scholar.google.com/citations?user=Wo5HJ8wAAAAJ)
+- [GitHub](https://github.com/cheng-yeh)
+- [LinkedIn](https://www.linkedin.com/in/cheng-yeh)
+- [The Mind's Transformer, project page](https://mindtransformer.github.io/)
+- [The Mind's Transformer, paper](https://openreview.net/forum?id=PgIlCCNxdB)
+- Email: cchen847@gatech.edu
