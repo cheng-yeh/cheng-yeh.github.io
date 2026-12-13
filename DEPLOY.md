@@ -10,7 +10,7 @@ The site is plain static files. There is no build step and no bundler: `index.ht
 | `assets/img/` | Portrait and figures |
 | `assets/video/gallery-loss.mp4` | The looping clip for the EEG-to-image entry |
 | `assets/fonts/` | Source Sans 3, the one typeface of the page, self-hosted, with its SIL Open Font License file |
-| `assets/Cheng-Yeh-Chen-CV.pdf` | The CV the page links to. It is the file already in the repo, unchanged. Replace it when the new CV is ready |
+| `assets/Cheng-Yeh-Chen-CV.pdf` | The CV the page links to. It is now the one-page NeuroAI resume, saved under the same file name the old CV had, so it replaces that file and existing links keep working |
 | `favicon.svg`, `apple-touch-icon.png` | Icons |
 | `og.png` | 1200×630 social preview card |
 | `404.html` | Not-found page |
@@ -23,13 +23,20 @@ The site is plain static files. There is no build step and no bundler: `index.ht
 git clone git@github.com:cheng-yeh/cheng-yeh.github.io.git
 cd cheng-yeh.github.io
 
+# Bookmark the site as it is now, so it is easy to find later
+git tag previous-site
+
 # Copy the CONTENTS of this folder over the repo root
 cp -R /path/to/this-folder/. .
 
 git add -A
 git commit -m "New site: white single-page profile"
-git push origin master
+git push origin master previous-site
 ```
+
+Git keeps every earlier commit, so the previous site stays in the repo's history, and the `previous-site` tag points at it. To look at it, run `git checkout previous-site` (and `git checkout master` to return). To put it back online, run `git revert HEAD` and push.
+
+If you copied an earlier version of this folder into the repo, six pictures are no longer used and can be deleted from `assets/img/`: `dta.webp`, `sauna.webp`, `cortical-flow.webp`, `brain-proxy.webp`, `lovif-0072-original.jpg` and `lovif-0072-reconstructed.jpg`. `git add -A` records the deletions.
 
 Pages keeps serving from `master` / root, as it does now. Files that are in the repo but not in this folder (`LICENSE`, `_bibliography/`, `.gitignore`) are left alone.
 
@@ -37,18 +44,17 @@ Pages keeps serving from `master` / root, as it does now. Files that are in the 
 
 | File | Source |
 | --- | --- |
-| `loop.webp` | Talk "Aligning brains and transformers", slide 37 |
+| `loop.webp` | Redrawn from the talk "Aligning brains and transformers", slide 37, with larger type. The brain drawing is cut from that slide; the rest is drawn by `make_loop.py` |
 | `mindtransformer-fig1.webp` | The Mind's Transformer, Figure 1 (rendered from the paper PDF) |
 | `gallery-loss.mp4`, `gallery-loss-poster.jpg` | Competition talk "Every training image is a wrong answer", the reveal on slide 3, cropped to the figure and looped |
-| `lovif-0072-original.jpg`, `lovif-0072-reconstructed.jpg` | Frozen Decoder, Better Bits, Figure 2, test image 0072 (the two images embedded in the paper PDF, 793×528) |
+| `lovif-0023-original.jpg`, `lovif-0023-reconstructed.jpg` | The hardest test image of the LoViF challenge, 0023, and our decoded submission for it, both at full resolution (1024×1536). Saved from your two PNG files as high-quality JPEG so the page stays light |
 | `sns-fig1.webp` | EEG Does Not Spell What You Read, Figure 1 |
-| `dta.webp`, `sauna.webp`, `cortical-flow.webp`, `brain-proxy.webp` | Talk slides 25, 28, 53 and 54 |
 | `cheng-yeh-chen.jpg`, `cheng-yeh-chen-square.jpg` | The portrait from the previous site. The square crop is used on phones |
 
 ## Changing things later
 
 - **Swap a figure.** Replace the file in `assets/img/` with one of the same name. If its proportions change, update the `width` and `height` attributes on its `<img>` in `index.html`.
-- **Compression demo.** The slider compares the two `lovif-0072-*.jpg` files. Higher-resolution versions with the same names work as they are; raise `max-width:793px` in the `.narrow` rule to let them grow. To use your own zoom animation instead, replace the `<div class="frame compare-frame">…</div>` block inside `<article id="compression">` with a `<video>` like the one in `<article id="eeg-to-image">`, and delete the "Compare slider" part of the script.
+- **Compression demo.** The two `lovif-0023-*.jpg` files sit side by side. Left alone, the pair tours three spots (zoom in, hold, zoom out, next spot) and repeats; the first click ends the tour, and from then on a click zooms both pictures in at that spot and the next click zooms back out. The three spots are `data-spots` on `<div class="zoompair">`, each an `x,y` pair given as fractions of the width and height. The labels on the pictures are plain text in the two `<span class="tag">` elements: the original PNG is 4,721,755 bytes (4.7 MB) and our compressed file is 1,746 bytes (1.7 KB), about 2,700 times smaller. To show another image, replace both files under the same names (keep the two the same pixel size) and update the labels.
 - **Recent results at the top.** They are the three items of `<ul class="results">` in the header. The same results appear under Honors in the Background section.
 - **Awards.** A line with `class="honor"` is shown in the award color. Each selected work can have one under its venue.
 - **When the EEG-to-text paper is accepted.** Change its byline, `Manuscript under review, 2026`, to authors and venue in the same form as the other entries, and add it to the Publications list.
