@@ -94,9 +94,9 @@ figure{margin:0}
 .enlarge{display:block;width:100%;cursor:zoom-in}
 .text-button{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em;white-space:nowrap}
 .text-button:hover{text-decoration-thickness:2px}
-.loop{margin-top:22px;max-width:620px}
+.loop{margin:22px auto 0;max-width:620px}
 .loop img{width:100%}
-.loop + .section-note{margin-top:22px}
+.loop + .section-note{margin:22px auto 0;text-align:center}
 
 /* selected work: the figure, then title and summary */
 .work{margin-top:64px}
@@ -115,7 +115,7 @@ figure{margin:0}
 .clip video{cursor:pointer}
 
 /* original and reconstruction side by side; a click zooms both in at the same spot */
-.narrow{max-width:760px}
+.narrow{max-width:760px;margin-left:auto;margin-right:auto}
 .zoompair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);user-select:none;-webkit-user-select:none}
 .zoompair .pane{position:relative;overflow:hidden;background:#fff;cursor:zoom-in;touch-action:manipulation}
 .zoompair.zoomed .pane{cursor:zoom-out}

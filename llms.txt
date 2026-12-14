@@ -15,7 +15,7 @@
 - Ph.D. student, Electrical and Computer Engineering, Georgia Institute of Technology, 2023 to present.
 - M.S., Communication Engineering, National Taiwan University, 2019 to 2021.
 - B.S., Electrical Engineering, National Taiwan University, 2015 to 2019.
-- Skills: transformer probing, brain encoding and decoding with fMRI, EEG, MEG and iEEG; PyTorch, Hugging Face, nilearn; Python, C/C++, MATLAB, Bash.
+- Skills: transformer probing, brain encoding and decoding with fMRI, EEG, MEG and iEEG; Python with PyTorch, NumPy, SciPy, scikit-learn, MNE and Hugging Face.
 
 ## Links
 
