@@ -96,7 +96,11 @@ figure{margin:0}
 .text-button:hover{text-decoration-thickness:2px}
 .loop{margin:22px auto 0;max-width:620px}
 .loop img{width:100%}
-.loop + .section-note{margin:22px auto 0;text-align:center}
+.loop + .section-note{margin:22px auto 0;max-width:46rem;text-align:center}
+.both{width:fit-content;max-width:100%;margin:10px auto 0;text-align:left}
+.both li{position:relative;margin-top:6px;padding-left:1.1em}
+.both li::before{content:"";position:absolute;left:.15em;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--soft)}
+.both b{font-weight:600;color:var(--ink)}
 
 /* selected work: the figure, then title and summary */
 .work{margin-top:64px}
@@ -236,7 +240,13 @@ footer .contact{margin-top:8px}
       <img src="assets/img/loop.webp" width="1800" height="1134" alt="Diagram of a brain on the left and a transformer block on the right, joined by two arrows. Encoding runs from model features to brain activity. Decoding runs from brain signals to an image, speech or text.">
     </button>
   </figure>
-  <p class="section-note">Brains and transformer models converge on similar representations. I use it in both directions. Encoding predicts brain activity from language, vision and speech models. Decoding reads what a person saw, heard or read back out of fMRI, MEG and EEG.</p>
+  <div class="section-note">
+    <p>Brains and transformer models converge on similar representations. I use it in both directions.</p>
+    <ul class="both">
+      <li><b>Encoding</b> predicts brain activity from language, vision and speech models.</li>
+      <li><b>Decoding</b> reads what a person saw, heard or read back out of fMRI, MEG and EEG.</li>
+    </ul>
+  </div>
 </section>
 
 <section id="work">
