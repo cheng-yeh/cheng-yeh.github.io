@@ -57,7 +57,7 @@ Pages keeps serving from `master` / root, as it does now. Files that are in the 
 - **Compression demo.** The two `lovif-0023-*.jpg` files sit side by side. Left alone, the pair tours three spots (zoom in, hold, zoom out, next spot) and repeats; the first click ends the tour, and from then on a click zooms both pictures in at that spot and the next click zooms back out. The three spots are `data-spots` on `<div class="zoompair">`, each an `x,y` pair given as fractions of the width and height. The labels on the pictures are plain text in the two `<span class="tag">` elements: the original PNG is 4,721,755 bytes (4.7 MB) and our compressed file is 1,746 bytes (1.7 KB), about 2,700 times smaller. To show another image, replace both files under the same names (keep the two the same pixel size) and update the labels.
 - **Recent results at the top.** They are the three items of `<ul class="results">` in the header. The same results appear under Honors in the Background section.
 - **Awards.** A line with `class="honor"` is shown in the award color. Each selected work can have one under its venue.
-- **When the EEG-to-text paper is accepted.** Change its byline, `Manuscript under review, 2026`, to authors and venue in the same form as the other entries, and add it to the Publications list.
+- **EEG-to-text paper.** It is listed as an ICLR 2027 paper, second under Selected work and first under Publications. Its author line is still to be added: the byline is in `<article id="eeg-to-text">`, and the Publications entry is the first `<li>` in the list.
 - **Adding a work.** Copy one `<article class="work">…</article>` block and edit it. The order in the file is the order on the page.
 
 ## Analytics
