@@ -4,10 +4,10 @@
 
 ## Key results
 
-- ICLR 2026 paper, first author: "The Mind's Transformer: Computational Neuroanatomy of LLM-Brain Alignment" (Cheng-Yeh Chen, Raghupathy Sivakumar). Review scores in the top 4% to 9%. Tests 13 states inside each transformer block, in 21 LLMs, against fMRI from 49 listeners. Choosing the right states improves the fit in primary auditory cortex by 31%.
+- ICLR 2026 paper, first author: "The Mind's Transformer: Computational Neuroanatomy of LLM-Brain Alignment" (Cheng-Yeh Chen, Raghupathy Sivakumar). ICLR review scores in the top 4% to 9%. Tests 13 states inside each transformer block, in 21 LLMs, against fMRI from 49 listeners. Choosing the right states improves the fit in primary auditory cortex by 31%.
 - 3rd place of 169 teams in EEG-to-IMG decoding (Track 1), EEG/EMG Foundation Challenge, Brain and Body Workshop at NeurIPS 2026. Method: a gallery loss that uses every training image as a wrong answer.
 - Outstanding Challenge Paper Award and 2nd place in the LoViF 2026 Challenge on Ultra-Low Bitrate Image Compression at ECCV 2026 (leaderboard entry: cchen847). Paper: "Frozen Decoder, Better Bits: Per-Image Latent Rate-Distortion Optimization for Ultra-Low Bitrate Compression" (Cheng-Yeh Chen, Raghupathy Sivakumar).
-- ICLR 2027 paper, first author: "EEG Does Not Spell What You Read: Semantic Neighbourhood Synthesis for Open-Vocabulary EEG-to-Text". Recovers the meaning of a sentence a person read from EEG; identifies the read sentence 34% more often than the strongest baseline.
+- ICLR 2027 paper, first author: "EEG Does Not Spell What You Read: Semantic Neighbourhood Synthesis for Open-Vocabulary EEG-to-Text" (Cheng-Yeh Chen, Raghupathy Sivakumar). Recovers the meaning of a sentence a person read from EEG; identifies the read sentence 34% more often than the strongest baseline.
 - 5th of 53, MEG speech detection, 2025 PNPL (LibriBrain) Competition, NeurIPS 2025 Competition Track (team lead).
 
 ## Background
